@@ -1,6 +1,6 @@
 # Aspect-Based Sentiment Analysis (ABSA)
 
-This repository contains the official implementation for the research-project **"Aspect-Based Sentiment Analysis (ABSA)"** by **Abhinav Chauhan**.
+This repository contains the official implementation for the research-project **"Aspect-Based Sentiment Analysis (ABSA)"**.
 
 ---
 
